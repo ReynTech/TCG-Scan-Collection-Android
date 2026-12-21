@@ -21,14 +21,6 @@
 > O app está em desenvolvimento. Cada versão nova aparece em
 > [**Releases**](../../releases), com as novidades daquela versão.
 
-## Telas
-
-<p align="center">
-  <img src="prints/1-inicio.png" width="240" alt="Tela inicial: escolha do jogo">
-  <img src="prints/2-listas.png" width="240" alt="Listas do Magic com o botão Escanear agora">
-  <img src="prints/4-config.png" width="240" alt="Configurações: preços e bibliotecas">
-</p>
-
 ## Como instalar
 
 1. Abra a página de [**Releases**](../../releases) no celular e baixe o arquivo **`.apk`** da versão mais nova.
