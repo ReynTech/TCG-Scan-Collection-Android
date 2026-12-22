@@ -5,7 +5,7 @@
 <h1 align="center">TCG Scan Collection para Android</h1>
 
 <p align="center">
-  Aponte a câmera para a carta e o app reconhece na hora.<br>
+  Aponte a câmera para a carta e monte a sua coleção.<br>
   <b>Magic: The Gathering · Pokémon TCG · Yu-Gi-Oh!</b>
 </p>
 
@@ -13,38 +13,69 @@
 
 ## O que o app faz
 
-- **Escaneia pela câmera:** segure a carta dentro da moldura e ela é reconhecida sozinha, pela arte e pelo nome.
-- **Mostra edição, número e preço**, em dólar ou em real (o valor em reais é uma estimativa, convertida pela cotação do Banco Central).
-- **Guarda as suas listas** no celular, salvas na hora, e **exporta** em TXT, CSV ou Moxfield.
-- **Funciona sem internet:** as bibliotecas de Magic, Pokémon e Yu-Gi-Oh! já vêm no app.
-
-> O app está em desenvolvimento. Cada versão nova aparece em
-> [**Releases**](../../releases), com as novidades daquela versão.
+- **Reconhece a carta pela câmera**, pela arte, pelo nome e pelo número no rodapé.
+- **Mostra a edição, o número e o preço**, em dólar ou em real.
+- **Guarda as cartas em listas**, com o valor total e uma capa para cada lista.
+- **Funciona sem internet** para escanear e buscar.
+- **Exporta** as listas em TXT, CSV e Moxfield (só Magic).
+- **Faz backup**, que também abre no TCG Scan Collection para PC.
+- Está em **português e inglês**.
 
 ## Como instalar
 
-1. Abra a página de [**Releases**](../../releases) no celular e baixe o arquivo **`.apk`** da versão mais nova.
-2. Abra o arquivo baixado. O Android vai pedir para **permitir a instalação** pelo navegador
-   (ou pelo app de arquivos): permita só para essa instalação.
-3. Abra o **TCG Scan Collection** e, na primeira vez, permita o uso da **câmera**.
+1. No celular, abra a página de [**downloads**](https://github.com/ReynTech/TCG-Scan-Collection-Android/releases) e baixe o arquivo **`.apk`** da versão mais nova.
+2. Abra o arquivo. Se o Android pedir, permita a instalação por aquele aplicativo.
+3. Abra o app, leia os termos de uso e permita o uso da **câmera**.
 
-**Requisitos:** Android 12 ou mais novo e câmera traseira. A internet só é necessária para os preços do dia, as cartas novas e as atualizações.
+**Requisitos:** Android 12 ou mais novo e câmera traseira.
+
+## Primeiros passos
+
+1. **Escolha o jogo** na tela inicial.
+2. Toque em **Escanear agora**. O app cria uma lista nova e liga a câmera.
+3. Na primeira vez em cada jogo, aceite baixar o **índice de imagens**. Com ele, o app acerta mais a edição.
+4. **Segure a carta parada dentro da moldura.** Quando ela é reconhecida, o app toca um bip e salva a carta na lista.
+5. Toque em **voltar** para ver a lista. Está tudo salvo.
+
+### Dicas para ler melhor
+
+- Use boa luz e evite reflexo no protetor da carta.
+- Se a imagem estiver embaçada, **toque nela para focar**.
+- Se aparecer **"edição em dúvida"**, segure a carta na moldura por mais 1 ou 2 segundos.
+- **Edição errada?** Toque na carta e escolha a certa.
+- **Carta errada?** Toque em **Desfazer**.
+- **A câmera não reconheceu?** Use **Adicionar** e procure pelo nome.
+
+## Perguntas comuns
+
+**Como atualizo o app?**
+Na tela inicial, toque em **Sobre (ⓘ) → Verificar atualização**. As suas listas continuam no celular.
+
+**Saiu uma coleção nova e a carta não aparece. E agora?**
+Em **Configurações**, toque em **Procurar cartas novas** no jogo dela.
+
+**Como não perder as minhas listas?**
+Em **Configurações → Backup**, salve o arquivo fora do celular. **Desinstalar o app apaga as listas.**
+
+**Como levo as listas para o PC?**
+Salve um backup, extraia o `.zip` no computador e, no app do PC, use **Importar dados de outra pasta**. Essa importação substitui as listas que estão no PC. O app guarda antes uma cópia delas na pasta `Backups`.
+
+**O preço em real é o das lojas brasileiras?**
+Não. É uma estimativa: o preço em dólar convertido pela cotação do Banco Central.
 
 ## Privacidade
 
-- A câmera é usada só para ler a carta, no próprio celular. Nenhuma foto é enviada ou guardada.
-- Para achar a carta, o app consulta pela internet o nome lido nas bases públicas de cada jogo
-  (Scryfall, Pokémon TCG API e YGOPRODeck).
+- As imagens da câmera são analisadas no próprio celular. O app não guarda nem envia as fotos.
+- As listas ficam só no celular. Elas só saem dele se você exportar ou enviar um backup.
+- O app usa a internet para buscar cartas, imagens, preços e atualizações, e para mostrar anúncios do Google AdMob, que pode coletar dados do aparelho, como o identificador de publicidade.
+- Os detalhes estão em **Configurações → Termos de uso**.
+
+## Ajuda
+
+Dúvidas, problemas ou sugestões: abra uma [**Issue**](https://github.com/ReynTech/TCG-Scan-Collection-Android/issues) ou escreva para **reyntechsuporte@gmail.com**.
 
 ## Aviso legal
 
-O TCG Scan Collection é um projeto independente, **sem afiliação** com Wizards of the Coast, The Pokémon
-Company, Nintendo, Game Freak, Creatures, Konami ou com as bases de dados citadas. Magic: The Gathering,
-Pokémon e Yu-Gi-Oh! são marcas dos seus respectivos donos. Nomes, imagens e preços das cartas vêm de
-fontes públicas e pertencem aos seus donos.
+O TCG Scan Collection é um projeto independente, **sem afiliação** com Wizards of the Coast, The Pokémon Company, Nintendo, Creatures, GAME FREAK, Konami, Scryfall, YGOPRODeck ou Pokémon TCG API. As marcas, os nomes e as imagens das cartas pertencem aos seus respectivos donos.
 
-## Contato
-
-Dúvidas, problemas ou sugestões: abra uma [**Issue**](../../issues).
-
-<p align="center"><sub>© ReynTech</sub></p>
+<p align="center"><sub>© ReynTech LTDA. Todos os direitos reservados.</sub></p>
