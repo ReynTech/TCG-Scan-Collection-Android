@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="160" alt="TCG Scan Collection">
+  <img src="logo.png" width="120" alt="TCG Scan Collection">
 </p>
 
 <h1 align="center">TCG Scan Collection para Android</h1>
