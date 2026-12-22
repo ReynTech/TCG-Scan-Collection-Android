@@ -67,7 +67,7 @@ Não. É uma estimativa: o preço em dólar convertido pela cotação do Banco C
 
 - As imagens da câmera são analisadas no próprio celular. O app não guarda nem envia as fotos.
 - As listas ficam só no celular. Elas só saem dele se você exportar ou enviar um backup.
-- O app usa a internet para buscar cartas, imagens, preços e atualizações, e para mostrar anúncios do Google AdMob, que pode coletar dados do aparelho, como o identificador de publicidade.
+- O app usa a internet para buscar cartas, imagens, preços e atualizações.
 - Os detalhes estão em **Configurações → Termos de uso**.
 
 ## Ajuda
