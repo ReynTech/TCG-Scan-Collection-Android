@@ -82,6 +82,6 @@ Dúvidas, problemas ou sugestões: abra uma [**Issue**](https://github.com/ReynT
 
 ## Aviso legal
 
-O TCG Scan Collection é um projeto independente, **sem afiliação** com Wizards of the Coast, The Pokémon Company, Nintendo, Creatures, GAME FREAK, Konami, Scryfall, YGOPRODeck ou Pokémon TCG API. As marcas, os nomes e as imagens das cartas pertencem aos seus respectivos donos.
+O TCG Scan Collection é um projeto independente, **sem afiliação** com Wizards of the Coast, The Pokémon Company, Nintendo, Creatures, GAME FREAK, Konami, Scryfall, YGOPRODeck ou TCGdex. As marcas, os nomes e as imagens das cartas pertencem aos seus respectivos donos.
 
 <p align="center"><sub>© ReynTech LTDA. Todos os direitos reservados.</sub></p>
