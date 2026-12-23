@@ -54,11 +54,17 @@ Na tela inicial, toque em **Sobre (ⓘ) → Verificar atualização**. As suas l
 **Saiu uma coleção nova e a carta não aparece. E agora?**
 Em **Configurações**, toque em **Procurar cartas novas** no jogo dela.
 
+**Quantas cartas cabem numa lista?**
+Até 5.000. Depois disso, é só criar outra lista. Não há limite de listas.
+
 **Como não perder as minhas listas?**
 Em **Configurações → Backup**, salve o arquivo fora do celular. **Desinstalar o app apaga as listas.**
 
 **Como levo as listas para o PC?**
 Salve um backup, extraia o `.zip` no computador e, no app do PC, use **Importar dados de outra pasta**. Essa importação substitui as listas que estão no PC. O app guarda antes uma cópia delas na pasta `Backups`.
+
+**O que quer dizer "N/A" no preço?**
+Que a fonte de preços não tem o valor daquela carta.
 
 **O preço em real é o das lojas brasileiras?**
 Não. É uma estimativa: o preço em dólar convertido pela cotação do Banco Central.
@@ -68,7 +74,7 @@ Não. É uma estimativa: o preço em dólar convertido pela cotação do Banco C
 - As imagens da câmera são analisadas no próprio celular. O app não guarda nem envia as fotos.
 - As listas ficam só no celular. Elas só saem dele se você exportar ou enviar um backup.
 - O app usa a internet para buscar cartas, imagens, preços e atualizações.
-- Os detalhes estão em **Configurações → Termos de uso**.
+- Os detalhes estão em **Configurações → Política de privacidade**.
 
 ## Ajuda
 
